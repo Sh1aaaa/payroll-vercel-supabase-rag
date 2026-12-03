@@ -12,13 +12,7 @@
     <div class="topbar-inner">
         <a class="brand" href="{{ url_for('dashboard') }}" aria-label="Bulacan State University HRMO Payroll Portal">
             <span class="brand-seal" aria-hidden="true">
-                <svg viewBox="0 0 100 100" role="img">
-                    <circle cx="50" cy="50" r="47" class="seal-outer"/>
-                    <circle cx="50" cy="50" r="39" class="seal-inner"/>
-                    <circle cx="50" cy="50" r="29" class="seal-center"/>
-                    <path d="M50 23 L55 39 L72 39 L58 49 L63 66 L50 56 L37 66 L42 49 L28 39 L45 39 Z" class="seal-star"/>
-                    <text x="50" y="82" text-anchor="middle" class="seal-year">1904</text>
-                </svg>
+                <img src="{{ url_for('static', filename='bulsu-seal.png') }}" alt="">
             </span>
             <span class="brand-copy">
                 <strong>Bulacan State University</strong>
