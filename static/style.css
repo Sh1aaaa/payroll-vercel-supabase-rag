@@ -138,3 +138,11 @@ textarea{resize:vertical}
 .password-box input{padding-right:70px}
 .show-password{position:absolute;right:8px;top:8px;border:0;background:transparent;color:var(--maroon);font-weight:700;cursor:pointer}
 .alert{padding:12px;border-radius:6px;margin-bottom:12px;background:#fbf3df;color:#665638}
+
+/* Official BulSU seal on the login page */
+.auth-logo{display:flex;justify-content:center;align-items:center;margin:4px auto 12px}
+.auth-logo img{display:block;width:76px;height:76px;object-fit:contain;border-radius:50%}
+
+/* BulSU seal shared by every authentication page */
+.auth-logo{display:flex;justify-content:center;align-items:center;margin:4px auto 12px}
+.auth-logo img{display:block;width:76px;height:76px;object-fit:contain;border-radius:50%}
