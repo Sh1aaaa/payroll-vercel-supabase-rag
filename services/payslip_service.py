@@ -11,6 +11,7 @@ Existing Flask call signature is preserved:
 from io import BytesIO
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from datetime import date
+from pathlib import Path
 from reportlab.pdfgen import canvas
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
@@ -184,7 +185,16 @@ def generate_payslip_pdf(employee, payroll_item, payroll_run, deductions):
             text(col2 + 2 * mm, baseline, unit, 7.7)
         y -= height
 
-    # Header intentionally has no invented university seal, officer, or signature.
+    # Official BulSU seal at the left of the university heading.
+    # Keep the logo optional so PDF generation still works if the asset is absent.
+    logo_path = Path(__file__).resolve().parent.parent / "static" / "bulsu-seal.png"
+    if logo_path.is_file():
+        logo_size = 17 * mm
+        pdf.drawImage(
+            str(logo_path), left + 7 * mm, y - 10 * mm,
+            width=logo_size, height=logo_size,
+            preserveAspectRatio=True, mask="auto",
+        )
     text(pw / 2, y, "Bulacan State University", 15, True, "center")
     y -= 6 * mm
     text(pw / 2, y, "City of Malolos, Bulacan", 9, False, "center")
