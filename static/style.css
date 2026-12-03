@@ -21,7 +21,7 @@ a{color:var(--maroon)}
 .topbar-inner{max-width:1400px;margin:0 auto;min-height:82px;padding:10px 28px;display:flex;align-items:center;gap:26px}
 .brand{color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:12px;white-space:nowrap;min-width:max-content}
 .brand-seal{display:inline-flex;width:54px;height:54px;flex:0 0 54px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.2))}
-.brand-seal svg{width:100%;height:100%}
+.brand-seal img{display:block;width:100%;height:100%;object-fit:contain;border-radius:50%}
 .seal-outer{fill:#e2b83f;stroke:#f8e8a5;stroke-width:2}
 .seal-inner{fill:#8c1720;stroke:#f4d66e;stroke-width:2}
 .seal-center{fill:#f4e4ac;stroke:#8c1720;stroke-width:1.5}
